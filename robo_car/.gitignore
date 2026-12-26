@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+*-env/
+venv/
+
+# Big models (download them again with the README steps)
+vosk-model-*/
+*.pt
+*_ncnn_model/
+*.onnx
+
+# Audio (your own startup sound may have a copyright)
+*.wav
+*.mp3
+
+# Secrets and system files
+.env
+*.key
+.DS_Store
