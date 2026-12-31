@@ -1,0 +1,21 @@
+from gpiozero import DistanceSensor
+from RPLCD.i2c import CharLCD
+from time import sleep
+
+# Replace 0x27 with whatever address i2cdetect showed you
+lcd = CharLCD('PCF8574', 0x27, cols=16, rows=2)
+
+sensor = DistanceSensor(echo=24, trigger=23, max_distance=2)
+
+lcd.clear()
+lcd.write_string("Distance Sensor")
+sleep(1)
+
+while True:
+    distance_cm = sensor.distance * 100
+    lcd.clear()
+    lcd.cursor_pos = (0, 0)
+    lcd.write_string("Distance:")
+    lcd.cursor_pos = (1, 0)
+    lcd.write_string(f"{distance_cm:.1f} cm")
+    sleep(0.5)

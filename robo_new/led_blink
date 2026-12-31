@@ -1,0 +1,24 @@
+"""Video 2: blink one LED from the Raspberry Pi. LED on GPIO17 (physical pin 11)."""
+from time import sleep
+from gpiozero import LED
+
+LED_PIN = 17      # GPIO number, not the physical pin number
+ON_TIME = 1.0     # seconds on
+OFF_TIME = 1.0    # seconds off
+
+led = LED(LED_PIN)
+
+print("Blinking. Press Ctrl+C to stop.")
+try:
+    while True:
+        led.on()
+        print("ON")
+        sleep(ON_TIME)
+        led.off()
+        print("OFF")
+        sleep(OFF_TIME)
+except KeyboardInterrupt:
+    print("\nStopped.")
+finally:
+    led.off()
+    led.close()

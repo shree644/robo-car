@@ -1,0 +1,529 @@
+seconds,action,left_cm,front_cm,right_cm,left_wheel,right_wheel,detail,camera_sees
+1.80,READY,200,200,200,0.00,0.00,,laptop:0.76 person:0.90
+2.60,WAIT,200,200,200,0.00,0.00,person ahead,laptop:0.76 person:0.90
+10.62,STOP,200,200,200,0.00,0.00,person,laptop:0.76 person:0.90
+13.10,SCAN,94,200,200,0.00,0.00,75:95 50:94 25:200 0:200 -25:200 -50:200 -75:200,laptop:0.76 person:0.90
+13.10,TURN,94,200,200,1.00,-1.00,50 degrees right,laptop:0.76 person:0.90
+15.08,LOOK,50,50,51,0.65,0.65,more space on the right,laptop:0.70 person:0.82
+15.08,CURVE,50,50,51,0.85,0.23,right,laptop:0.70 person:0.82
+15.18,CURVE,50,50,51,0.85,0.23,right,laptop:0.69 person:0.83
+15.28,CURVE,50,50,51,0.85,0.22,right,laptop:0.69 person:0.83
+15.38,CURVE,50,51,51,0.85,0.23,right,traffic-light:0.34
+15.48,DRIVE,50,200,51,0.80,0.80,,traffic-light:0.34
+15.58,DRIVE,50,200,51,0.80,0.80,,nothing
+15.68,DRIVE,50,113,51,0.80,0.80,,nothing
+15.78,DRIVE,50,110,51,0.80,0.80,,chair:0.94
+15.88,DRIVE,50,109,51,0.80,0.80,,chair:0.95
+15.98,DRIVE,50,107,51,0.80,0.80,,chair:0.95
+16.08,DRIVE,50,104,51,0.80,0.80,,chair:0.96
+16.18,DRIVE,50,102,51,0.80,0.80,,chair:0.96
+16.28,DRIVE,50,101,51,0.80,0.80,,chair:0.97
+17.58,LOOK,90,73,81,0.65,0.65,more space on the right,nothing
+17.58,CURVE,90,73,81,0.85,0.32,right,nothing
+17.68,CURVE,90,72,81,0.85,0.32,right,nothing
+17.78,CURVE,90,69,81,0.85,0.31,right,nothing
+18.08,CURVE,90,63,81,0.85,0.28,right,nothing
+18.19,CURVE,90,61,81,0.85,0.27,right,nothing
+18.29,CURVE,90,59,81,0.85,0.27,right,nothing
+18.39,CURVE,90,58,81,0.85,0.26,right,nothing
+18.49,CURVE,90,57,81,0.85,0.26,right,nothing
+18.59,CURVE,90,57,81,0.85,0.26,right,nothing
+18.69,CURVE,90,57,81,0.85,0.26,right,nothing
+18.79,CURVE,90,73,81,0.85,0.33,right,nothing
+18.89,CURVE,90,73,81,0.85,0.33,right,nothing
+18.99,CURVE,90,72,81,0.85,0.32,right,nothing
+19.09,CURVE,90,68,81,0.85,0.31,right,nothing
+19.19,CURVE,90,67,81,0.85,0.30,right,nothing
+19.29,CURVE,90,62,81,0.85,0.28,right,nothing
+19.39,CURVE,90,61,81,0.85,0.27,right,nothing
+19.49,CURVE,90,57,81,0.85,0.26,right,nothing
+19.59,CURVE,90,57,81,0.85,0.26,right,nothing
+19.69,CURVE,90,56,81,0.85,0.25,right,nothing
+19.79,CURVE,90,55,81,0.85,0.25,right,nothing
+19.89,CURVE,90,53,81,0.85,0.24,right,nothing
+19.99,CURVE,90,52,81,0.85,0.23,right,nothing
+20.09,CURVE,90,51,81,0.85,0.23,right,nothing
+20.19,CURVE,90,51,81,0.85,0.23,right,person:0.98
+20.29,CURVE,90,50,81,0.85,0.22,right,nothing
+20.39,CURVE,90,50,81,0.85,0.22,right,nothing
+20.49,CURVE,90,50,81,0.85,0.22,right,nothing
+20.59,CURVE,90,43,81,0.85,0.19,right,nothing
+20.69,CURVE,90,37,81,0.85,0.16,right,car:0.98
+20.79,CURVE,90,31,81,0.85,0.14,right,nothing
+20.89,CURVE,90,31,81,0.85,0.14,right,nothing
+20.99,CURVE,90,50,81,0.85,0.22,right,nothing
+21.09,CURVE,90,51,81,0.85,0.23,right,nothing
+21.19,CURVE,90,51,81,0.85,0.23,right,nothing
+21.29,DRIVE,90,200,81,0.80,0.80,,nothing
+21.39,DRIVE,90,182,81,0.80,0.80,,nothing
+21.49,DRIVE,90,178,81,0.80,0.80,,nothing
+21.59,DRIVE,90,177,81,0.80,0.80,,nothing
+21.69,DRIVE,90,176,81,0.80,0.80,,nothing
+21.79,DRIVE,90,173,81,0.80,0.80,,nothing
+21.89,DRIVE,90,172,81,0.80,0.80,,nothing
+21.99,DRIVE,90,170,81,0.80,0.80,,nothing
+22.29,DRIVE,90,163,81,0.80,0.80,,nothing
+22.39,DRIVE,90,161,81,0.80,0.80,,nothing
+22.50,DRIVE,90,159,81,0.80,0.80,,nothing
+22.60,DRIVE,90,157,81,0.80,0.80,,nothing
+22.70,DRIVE,90,155,81,0.80,0.80,,nothing
+22.80,DRIVE,90,154,81,0.80,0.80,,nothing
+22.90,DRIVE,90,151,81,0.80,0.80,,nothing
+23.00,DRIVE,90,150,81,0.80,0.80,,nothing
+23.10,DRIVE,90,147,81,0.80,0.80,,nothing
+23.20,DRIVE,90,146,81,0.80,0.80,,nothing
+23.30,DRIVE,90,144,81,0.80,0.80,,nothing
+23.40,DRIVE,90,142,81,0.80,0.80,,nothing
+23.50,DRIVE,90,123,81,0.80,0.80,,nothing
+23.60,DRIVE,90,118,81,0.80,0.80,,nothing
+23.70,DRIVE,90,116,81,0.80,0.80,,nothing
+23.80,DRIVE,90,113,81,0.80,0.80,,nothing
+23.90,DRIVE,90,112,81,0.80,0.80,,nothing
+24.00,DRIVE,90,110,81,0.80,0.80,,suitcase:0.83
+24.10,DRIVE,90,107,81,0.80,0.80,,nothing
+24.20,DRIVE,90,106,81,0.80,0.80,,nothing
+24.30,DRIVE,90,103,81,0.80,0.80,,nothing
+24.40,DRIVE,90,101,81,0.80,0.80,,suitcase:0.84
+25.70,LOOK,92,78,85,0.65,0.65,more space on the right,nothing
+25.70,CURVE,92,78,85,0.85,0.35,right,nothing
+25.80,CURVE,92,76,85,0.85,0.34,right,nothing
+25.90,CURVE,92,75,85,0.85,0.34,right,nothing
+26.00,CURVE,92,74,85,0.85,0.33,right,nothing
+26.10,CURVE,92,73,85,0.85,0.33,right,nothing
+26.20,CURVE,92,73,85,0.85,0.33,right,nothing
+26.50,DRIVE,92,144,85,0.80,0.80,,nothing
+27.80,LOOK,140,125,131,0.65,0.65,more space on the right,nothing
+27.80,CURVE,140,125,131,0.85,0.45,right,nothing
+27.90,CURVE,140,122,131,0.85,0.45,right,nothing
+28.00,CURVE,140,121,131,0.85,0.45,right,nothing
+28.10,CURVE,140,119,131,0.85,0.45,right,nothing
+28.20,CURVE,140,83,131,0.85,0.38,right,nothing
+28.30,CURVE,140,64,131,0.85,0.29,right,nothing
+28.40,CURVE,140,61,131,0.85,0.28,right,nothing
+28.50,CURVE,140,59,131,0.85,0.26,right,nothing
+28.60,CURVE,140,58,131,0.85,0.26,right,nothing
+28.70,CURVE,140,57,131,0.85,0.26,right,nothing
+28.81,CURVE,140,56,131,0.85,0.25,right,nothing
+28.91,CURVE,140,55,131,0.85,0.25,right,nothing
+29.01,CURVE,140,55,131,0.85,0.25,right,nothing
+29.11,CURVE,140,55,131,0.85,0.25,right,nothing
+29.21,DRIVE,140,182,131,0.80,0.80,,nothing
+29.31,DRIVE,140,180,131,0.80,0.80,,nothing
+30.61,LOOK,172,158,165,0.65,0.65,more space on the right,nothing
+30.61,CURVE,172,158,165,0.85,0.45,right,nothing
+30.91,CURVE,172,153,165,0.85,0.45,right,nothing
+31.01,DRIVE,172,152,165,0.80,0.80,,nothing
+31.11,DRIVE,172,151,165,0.80,0.80,,nothing
+31.21,DRIVE,172,148,165,0.80,0.80,,nothing
+31.31,DRIVE,172,147,165,0.80,0.80,,nothing
+31.41,DRIVE,172,144,165,0.80,0.80,,nothing
+31.51,DRIVE,172,141,165,0.80,0.80,,nothing
+31.61,DRIVE,172,140,165,0.80,0.80,,nothing
+31.71,DRIVE,172,139,165,0.80,0.80,,nothing
+31.81,DRIVE,172,137,165,0.80,0.80,,nothing
+31.91,DRIVE,172,134,165,0.80,0.80,,nothing
+32.01,DRIVE,172,133,165,0.80,0.80,,nothing
+32.11,DRIVE,172,130,165,0.80,0.80,,nothing
+32.21,DRIVE,172,128,165,0.80,0.80,,nothing
+32.31,DRIVE,172,127,165,0.80,0.80,,nothing
+32.41,DRIVE,172,124,165,0.80,0.80,,nothing
+32.51,DRIVE,172,123,165,0.80,0.80,,nothing
+32.61,DRIVE,172,121,165,0.80,0.80,,nothing
+32.71,DRIVE,172,119,165,0.80,0.80,,nothing
+32.82,DRIVE,172,116,165,0.80,0.80,,nothing
+32.92,DRIVE,172,115,165,0.80,0.80,,nothing
+33.02,DRIVE,172,113,165,0.80,0.80,,nothing
+33.12,DRIVE,172,111,165,0.80,0.80,,nothing
+33.22,DRIVE,172,110,165,0.80,0.80,,nothing
+33.32,DRIVE,172,107,165,0.80,0.80,,nothing
+33.42,DRIVE,172,105,165,0.80,0.80,,nothing
+33.52,DRIVE,172,103,165,0.80,0.80,,nothing
+33.62,DRIVE,172,102,165,0.80,0.80,,nothing
+34.92,LOOK,93,82,88,0.65,0.65,more space on the right,nothing
+34.92,CURVE,93,82,88,0.85,0.37,right,nothing
+35.22,CURVE,93,77,88,0.85,0.35,right,nothing
+35.32,CURVE,93,76,88,0.85,0.34,right,nothing
+35.42,CURVE,93,58,88,0.85,0.26,right,nothing
+35.52,CURVE,93,57,88,0.85,0.26,right,nothing
+35.62,CURVE,93,57,88,0.85,0.26,right,nothing
+35.72,CURVE,93,57,88,0.85,0.26,right,nothing
+35.82,CURVE,93,66,88,0.85,0.30,right,nothing
+35.92,CURVE,93,66,88,0.85,0.30,right,nothing
+36.02,CURVE,93,64,88,0.85,0.29,right,nothing
+36.12,CURVE,93,64,88,0.85,0.29,right,nothing
+36.22,CURVE,93,63,88,0.85,0.28,right,nothing
+36.32,CURVE,93,63,88,0.85,0.28,right,nothing
+36.42,CURVE,93,63,88,0.85,0.28,right,nothing
+36.52,CURVE,93,63,88,0.85,0.28,right,toilet:1.00
+36.62,CURVE,93,63,88,0.85,0.29,right,nothing
+36.72,CURVE,93,64,88,0.85,0.29,right,nothing
+36.82,CURVE,93,64,88,0.85,0.29,right,nothing
+36.92,DRIVE,93,200,88,0.80,0.80,,person:0.83
+37.02,DRIVE,93,200,88,0.80,0.80,,person:0.82
+37.12,DRIVE,93,200,88,0.80,0.80,,person:0.83
+37.22,DRIVE,93,200,88,0.80,0.80,,person:0.83
+37.33,DRIVE,93,200,88,0.80,0.80,,person:0.84
+37.43,DRIVE,93,200,88,0.80,0.80,,person:0.84
+37.53,DRIVE,93,200,88,0.80,0.80,,person:0.84
+37.63,DRIVE,93,200,88,0.80,0.80,,person:0.83
+37.73,DRIVE,93,200,88,0.80,0.80,,person:0.83
+37.83,DRIVE,93,200,88,0.80,0.80,,person:0.83
+37.93,DRIVE,93,200,88,0.80,0.80,,person:0.83
+38.03,DRIVE,93,200,88,0.80,0.80,,person:0.84
+38.13,DRIVE,93,200,88,0.80,0.80,,person:0.84
+38.23,DRIVE,93,200,88,0.80,0.80,,person:0.84
+38.33,DRIVE,93,200,88,0.80,0.80,,person:0.84
+38.43,DRIVE,93,200,88,0.80,0.80,,person:0.84
+38.53,DRIVE,93,200,88,0.80,0.80,,person:0.85
+38.63,DRIVE,93,200,88,0.80,0.80,,person:0.85
+38.73,DRIVE,93,200,88,0.80,0.80,,person:0.85
+38.83,DRIVE,93,200,88,0.80,0.80,,person:0.86
+38.93,DRIVE,93,200,88,0.80,0.80,,person:0.85
+39.03,DRIVE,93,200,88,0.80,0.80,,person:0.85
+39.13,DRIVE,93,200,88,0.80,0.80,,nothing
+39.43,DRIVE,93,200,88,0.80,0.80,,nothing
+39.53,DRIVE,93,200,88,0.80,0.80,,nothing
+39.63,DRIVE,93,200,88,0.80,0.80,,nothing
+39.73,DRIVE,93,200,88,0.80,0.80,,nothing
+39.83,DRIVE,93,200,88,0.80,0.80,,nothing
+39.93,DRIVE,93,200,88,0.80,0.80,,nothing
+40.03,DRIVE,93,200,88,0.80,0.80,,nothing
+40.13,DRIVE,93,200,88,0.80,0.80,,nothing
+40.23,DRIVE,93,200,88,0.80,0.80,,nothing
+40.33,DRIVE,93,200,88,0.80,0.80,,nothing
+40.43,DRIVE,93,200,88,0.80,0.80,,nothing
+40.53,DRIVE,93,200,88,0.80,0.80,,nothing
+40.63,DRIVE,93,200,88,0.80,0.80,,nothing
+40.73,DRIVE,93,200,88,0.80,0.80,,nothing
+40.83,DRIVE,93,200,88,0.80,0.80,,nothing
+40.93,DRIVE,93,200,88,0.80,0.80,,nothing
+41.03,DRIVE,93,200,88,0.80,0.80,,nothing
+41.13,DRIVE,93,110,88,0.80,0.80,,nothing
+41.23,DRIVE,93,110,88,0.80,0.80,,nothing
+41.33,DRIVE,93,110,88,0.80,0.80,,nothing
+41.43,DRIVE,93,104,88,0.80,0.80,,nothing
+41.53,DRIVE,93,103,88,0.80,0.80,,nothing
+41.63,DRIVE,93,100,88,0.80,0.80,,nothing
+42.93,LOOK,92,81,86,0.65,0.65,more space on the right,nothing
+42.93,CURVE,92,81,86,0.85,0.37,right,nothing
+43.03,CURVE,92,80,86,0.85,0.36,right,nothing
+43.13,CURVE,92,79,86,0.85,0.36,right,nothing
+43.23,CURVE,92,78,86,0.85,0.35,right,nothing
+43.33,CURVE,92,53,86,0.85,0.24,right,nothing
+43.63,CURVE,92,48,86,0.85,0.21,right,nothing
+43.73,CURVE,92,45,86,0.85,0.20,right,nothing
+43.84,CURVE,92,43,86,0.85,0.19,right,nothing
+43.94,CURVE,92,43,86,0.85,0.19,right,person:0.92
+44.04,CURVE,92,40,86,0.85,0.18,right,person:0.92
+44.14,CURVE,92,40,86,0.85,0.18,right,person:0.91
+44.24,CURVE,92,40,86,0.85,0.18,right,person:0.91
+44.34,WAIT,92,41,86,0.00,0.00,person ahead,person:0.88
+52.36,STOP,92,41,86,0.00,0.00,person,laptop:0.69 person:0.87
+54.84,SCAN,200,150,200,0.00,0.00,75:172 50:200 25:151 0:150 -25:200 -50:200 -75:146,laptop:0.69 person:0.87
+54.84,TURN,200,150,200,-1.00,1.00,50 degrees left,laptop:0.69 person:0.87
+56.92,LOOK,33,23,28,0.65,0.65,more space on the right,laptop:0.67 person:0.92
+56.92,STOP,33,23,28,0.00,0.00,blocked,laptop:0.67 person:0.92
+59.40,SCAN,21,21,21,0.00,0.00,75:21 50:21 25:21 0:21 -25:21 -50:21 -75:21,laptop:0.67 person:0.92
+59.40,DEAD END,21,21,21,0.00,0.00,,laptop:0.67 person:0.92
+59.40,BACK,21,21,21,-1.00,-1.00,,laptop:0.67 person:0.92
+60.20,BACK,21,21,21,-1.00,-1.00,,person:0.94
+63.48,SCAN,46,46,46,0.00,0.00,75:46 50:46 25:46 0:46 -25:46 -50:46 -75:46,laptop:0.68 person:0.89
+63.48,TURN,46,46,46,-1.00,1.00,150 degrees left,laptop:0.68 person:0.89
+64.81,WAIT,46,106,46,0.00,0.00,person ahead,nothing
+64.91,WAIT,46,106,46,0.00,0.00,way is free,nothing
+64.91,DRIVE,46,106,46,0.80,0.80,,nothing
+65.01,DRIVE,46,106,46,0.80,0.80,,nothing
+65.11,DRIVE,46,106,46,0.80,0.80,,nothing
+65.21,DRIVE,46,105,46,0.80,0.80,,nothing
+65.32,DRIVE,46,104,46,0.80,0.80,,nothing
+65.42,DRIVE,46,103,46,0.80,0.80,,nothing
+65.52,DRIVE,46,102,46,0.80,0.80,,nothing
+65.62,DRIVE,46,100,46,0.80,0.80,,nothing
+66.92,LOOK,91,79,85,0.65,0.65,more space on the right,nothing
+66.92,CURVE,91,79,85,0.85,0.36,right,nothing
+67.02,CURVE,91,78,85,0.85,0.35,right,nothing
+67.12,CURVE,91,76,85,0.85,0.34,right,nothing
+67.22,CURVE,91,75,85,0.85,0.34,right,nothing
+67.32,CURVE,91,75,85,0.85,0.34,right,nothing
+67.42,CURVE,91,74,85,0.85,0.33,right,nothing
+67.52,CURVE,91,73,85,0.85,0.33,right,nothing
+67.62,CURVE,91,73,85,0.85,0.33,right,nothing
+67.72,CURVE,91,72,85,0.85,0.32,right,nothing
+67.82,CURVE,91,72,85,0.85,0.32,right,nothing
+67.92,CURVE,91,71,85,0.85,0.32,right,nothing
+68.02,CURVE,91,71,85,0.85,0.32,right,nothing
+68.12,CURVE,91,73,85,0.85,0.33,right,nothing
+68.22,CURVE,91,72,85,0.85,0.33,right,nothing
+68.32,CURVE,91,73,85,0.85,0.33,right,nothing
+68.42,CURVE,91,111,85,0.85,0.45,right,nothing
+68.52,CURVE,91,111,85,0.85,0.45,right,nothing
+68.62,CURVE,91,111,85,0.85,0.45,right,nothing
+68.72,CURVE,91,111,85,0.85,0.45,right,nothing
+69.03,CURVE,91,111,85,0.85,0.45,right,nothing
+69.13,CURVE,91,111,85,0.85,0.45,right,nothing
+69.23,CURVE,91,111,85,0.85,0.45,right,nothing
+69.33,CURVE,91,111,85,0.85,0.45,right,nothing
+69.43,CURVE,91,111,85,0.85,0.45,right,nothing
+69.53,CURVE,91,111,85,0.85,0.45,right,nothing
+69.63,CURVE,91,111,85,0.85,0.45,right,nothing
+69.73,CURVE,91,111,85,0.85,0.45,right,nothing
+69.83,CURVE,91,111,85,0.85,0.45,right,nothing
+69.93,CURVE,91,111,85,0.85,0.45,right,nothing
+70.03,CURVE,91,111,85,0.85,0.45,right,nothing
+70.13,CURVE,91,111,85,0.85,0.45,right,nothing
+70.23,CURVE,91,111,85,0.85,0.45,right,nothing
+70.33,CURVE,91,111,85,0.85,0.45,right,nothing
+70.43,CURVE,91,111,85,0.85,0.45,right,nothing
+70.43,STOP,91,111,85,0.00,0.00,stuck,nothing
+70.43,BACK,91,111,85,-1.00,-1.00,,nothing
+73.71,SCAN,65,66,200,0.00,0.00,75:127 50:65 25:66 0:66 -25:66 -50:200 -75:200,nothing
+73.71,TURN,65,66,200,1.00,-1.00,45 degrees right,nothing
+75.76,LOOK,61,53,56,0.65,0.65,more space on the right,nothing
+75.77,CURVE,61,53,56,0.85,0.24,right,nothing
+75.87,CURVE,61,142,56,0.85,0.45,right,nothing
+75.97,CURVE,61,139,56,0.85,0.45,right,nothing
+76.07,CURVE,61,132,56,0.85,0.45,right,nothing
+76.17,CURVE,61,61,56,0.85,0.27,right,nothing
+76.27,CURVE,61,46,56,0.85,0.21,right,nothing
+76.37,CURVE,61,46,56,0.85,0.20,right,nothing
+76.47,CURVE,61,56,56,0.85,0.25,right,nothing
+76.57,CURVE,61,55,56,0.85,0.25,right,nothing
+76.67,CURVE,61,54,56,0.85,0.24,right,nothing
+76.77,CURVE,61,52,56,0.85,0.23,right,nothing
+76.87,CURVE,61,51,56,0.85,0.23,right,nothing
+76.97,CURVE,61,51,56,0.85,0.23,right,nothing
+77.07,CURVE,61,50,56,0.85,0.22,right,nothing
+77.17,CURVE,61,48,56,0.85,0.22,right,nothing
+77.27,CURVE,61,48,56,0.85,0.21,right,nothing
+77.37,CURVE,61,48,56,0.85,0.21,right,nothing
+77.47,CURVE,61,48,56,0.85,0.21,right,laptop:0.88
+77.57,CURVE,61,48,56,0.85,0.21,right,nothing
+77.68,CURVE,61,48,56,0.85,0.21,right,nothing
+77.78,CURVE,61,49,56,0.85,0.22,right,nothing
+77.88,CURVE,61,50,56,0.85,0.22,right,car:0.84
+77.98,CURVE,61,52,56,0.85,0.23,right,nothing
+78.08,CURVE,61,52,56,0.85,0.23,right,nothing
+78.18,DRIVE,61,200,56,0.80,0.80,,nothing
+78.28,DRIVE,61,200,56,0.80,0.80,,nothing
+78.38,DRIVE,61,200,56,0.80,0.80,,nothing
+78.48,DRIVE,61,200,56,0.80,0.80,,nothing
+78.78,DRIVE,61,200,56,0.80,0.80,,nothing
+78.88,DRIVE,61,200,56,0.80,0.80,,tv:0.30
+78.98,DRIVE,61,200,56,0.80,0.80,,nothing
+79.08,DRIVE,61,200,56,0.80,0.80,,nothing
+79.18,DRIVE,61,200,56,0.80,0.80,,nothing
+79.28,DRIVE,61,200,56,0.80,0.80,,nothing
+79.38,DRIVE,61,200,56,0.80,0.80,,tv:0.29
+79.48,DRIVE,61,200,56,0.80,0.80,,tv:0.31
+79.58,DRIVE,61,200,56,0.80,0.80,,nothing
+79.68,DRIVE,61,200,56,0.80,0.80,,nothing
+79.78,DRIVE,61,200,56,0.80,0.80,,nothing
+79.88,DRIVE,61,200,56,0.80,0.80,,tv:0.28
+79.98,DRIVE,61,200,56,0.80,0.80,,tv:0.28
+80.08,DRIVE,61,200,56,0.80,0.80,,nothing
+80.18,DRIVE,61,200,56,0.80,0.80,,backpack:0.84 tv:0.27
+80.28,DRIVE,61,200,56,0.80,0.80,,backpack:0.84 tv:0.27
+80.38,DRIVE,61,200,56,0.80,0.80,,tv:0.28
+80.48,DRIVE,61,200,56,0.80,0.80,,tv:0.27
+80.58,DRIVE,61,200,56,0.80,0.80,,tv:0.27
+80.68,DRIVE,61,200,56,0.80,0.80,,tv:0.27
+80.78,DRIVE,61,200,56,0.80,0.80,,nothing
+80.88,DRIVE,61,200,56,0.80,0.80,,chair:0.82
+80.98,DRIVE,61,102,56,0.80,0.80,,chair:0.82
+82.29,LOOK,91,78,84,0.65,0.65,more space on the right,chair:0.83 tv:0.27
+82.29,CURVE,91,78,84,0.85,0.35,right,chair:0.83 tv:0.27
+82.39,CURVE,91,77,84,0.85,0.35,right,chair:0.85
+82.49,CURVE,91,75,84,0.85,0.34,right,car:0.87
+82.59,CURVE,91,74,84,0.85,0.33,right,car:0.87
+82.69,CURVE,91,72,84,0.85,0.32,right,car:0.87
+82.99,CURVE,91,73,84,0.85,0.33,right,nothing
+83.09,DRIVE,91,200,84,0.80,0.80,,nothing
+83.19,DRIVE,91,200,84,0.80,0.80,,nothing
+83.29,DRIVE,91,200,84,0.80,0.80,,nothing
+83.39,DRIVE,91,200,84,0.80,0.80,,nothing
+83.49,DRIVE,91,200,84,0.80,0.80,,backpack:0.87
+83.59,DRIVE,91,118,84,0.80,0.80,,backpack:0.86
+83.69,AVOID,91,63,84,0.80,0.80,"backpack, going left",backpack:0.87 person:0.81
+83.69,CURVE,91,63,84,0.28,0.85,left,backpack:0.87 person:0.81
+83.79,CURVE,91,60,84,0.27,0.85,left,backpack:0.87 person:0.81
+83.89,CURVE,91,57,84,0.26,0.85,left,backpack:0.87 person:0.81
+83.99,CURVE,91,57,84,0.26,0.85,left,nothing
+84.09,CURVE,91,54,84,0.24,0.85,left,nothing
+84.19,CURVE,91,52,84,0.23,0.85,left,nothing
+84.30,CURVE,91,50,84,0.22,0.85,left,car:0.87
+84.40,CURVE,91,50,84,0.22,0.85,left,car:0.87
+84.50,CURVE,91,51,84,0.23,0.85,left,car:0.88
+84.60,DRIVE,91,161,84,0.80,0.80,,nothing
+84.70,DRIVE,91,158,84,0.80,0.80,,car:0.92
+84.80,DRIVE,91,156,84,0.80,0.80,,nothing
+84.90,DRIVE,91,155,84,0.80,0.80,,nothing
+85.00,DRIVE,91,152,84,0.80,0.80,,nothing
+85.10,DRIVE,91,151,84,0.80,0.80,,nothing
+85.20,DRIVE,91,122,84,0.80,0.80,,nothing
+85.30,DRIVE,91,121,84,0.80,0.80,,nothing
+85.40,DRIVE,91,120,84,0.80,0.80,,nothing
+85.50,DRIVE,91,117,84,0.80,0.80,,nothing
+85.60,DRIVE,91,115,84,0.80,0.80,,nothing
+85.70,DRIVE,91,112,84,0.80,0.80,,nothing
+85.80,DRIVE,91,111,84,0.80,0.80,,nothing
+85.90,DRIVE,91,109,84,0.80,0.80,,nothing
+86.00,DRIVE,91,107,84,0.80,0.80,,nothing
+86.10,DRIVE,91,106,84,0.80,0.80,,nothing
+86.20,DRIVE,91,104,84,0.80,0.80,,nothing
+86.30,DRIVE,91,103,84,0.80,0.80,,nothing
+86.40,DRIVE,91,100,84,0.80,0.80,,nothing
+87.70,LOOK,92,73,80,0.65,0.65,more space on the left,nothing
+87.70,CURVE,92,73,80,0.33,0.85,left,nothing
+88.00,CURVE,92,69,80,0.31,0.85,left,nothing
+88.11,CURVE,92,67,80,0.30,0.85,left,nothing
+88.21,CURVE,92,66,80,0.30,0.85,left,laptop:0.99 person:0.98
+88.31,CURVE,92,65,80,0.29,0.85,left,laptop:0.98 person:0.99
+88.41,CURVE,92,62,80,0.28,0.85,left,laptop:0.98 person:0.99
+88.51,CURVE,92,59,80,0.27,0.85,left,person:0.98
+88.61,WAIT,92,58,80,0.00,0.00,person ahead,person:0.97
+96.62,STOP,92,58,80,0.00,0.00,person,person:0.98
+99.10,SCAN,59,62,62,0.00,0.00,75:59 50:59 25:71 0:62 -25:62 -50:62 -75:63,person:0.98
+99.10,TURN,59,62,62,1.00,-1.00,50 degrees right,person:0.98
+101.08,LOOK,58,58,58,0.65,0.65,more space on the left,person:0.99
+101.08,CURVE,58,58,58,0.26,0.85,left,person:0.99
+101.18,CURVE,58,58,58,0.26,0.85,left,nothing
+101.28,CURVE,58,58,58,0.26,0.85,left,person:0.99
+101.38,CURVE,58,57,58,0.26,0.85,left,person:0.99
+101.48,CURVE,58,57,58,0.26,0.85,left,person:0.99
+101.58,CURVE,58,57,58,0.26,0.85,left,person:0.98
+101.68,CURVE,58,57,58,0.26,0.85,left,person:0.99
+101.78,CURVE,58,74,58,0.33,0.85,left,person:0.98
+101.88,CURVE,58,74,58,0.33,0.85,left,person:0.98
+101.99,CURVE,58,71,58,0.32,0.85,left,person:0.98
+102.09,CURVE,58,69,58,0.31,0.85,left,nothing
+102.19,CURVE,58,64,58,0.29,0.85,left,nothing
+102.29,CURVE,58,58,58,0.26,0.85,left,nothing
+102.39,CURVE,58,64,58,0.29,0.85,left,nothing
+102.49,CURVE,58,64,58,0.29,0.85,left,nothing
+102.59,WAIT,58,64,58,0.00,0.00,person ahead,nothing
+103.09,WAIT,58,64,58,0.00,0.00,way is free,nothing
+104.29,LOOK,65,58,61,0.65,0.65,more space on the left,nothing
+104.29,CURVE,65,58,61,0.26,0.85,left,nothing
+104.59,CURVE,65,200,61,0.45,0.85,left,nothing
+104.69,DRIVE,65,150,61,0.80,0.80,,nothing
+104.79,DRIVE,65,148,61,0.80,0.80,,nothing
+104.89,DRIVE,65,145,61,0.80,0.80,,nothing
+105.00,DRIVE,65,144,61,0.80,0.80,,nothing
+105.10,DRIVE,65,142,61,0.80,0.80,,nothing
+105.20,DRIVE,65,140,61,0.80,0.80,,nothing
+105.30,DRIVE,65,139,61,0.80,0.80,,nothing
+105.40,DRIVE,65,139,61,0.80,0.80,,nothing
+105.50,DRIVE,65,200,61,0.80,0.80,,nothing
+105.60,DRIVE,65,200,61,0.80,0.80,,nothing
+105.70,DRIVE,65,200,61,0.80,0.80,,nothing
+105.80,DRIVE,65,200,61,0.80,0.80,,nothing
+105.90,DRIVE,65,200,61,0.80,0.80,,nothing
+106.00,DRIVE,65,200,61,0.80,0.80,,nothing
+106.10,DRIVE,65,200,61,0.80,0.80,,nothing
+106.20,DRIVE,65,200,61,0.80,0.80,,nothing
+106.30,DRIVE,65,200,61,0.80,0.80,,nothing
+106.40,DRIVE,65,200,61,0.80,0.80,,nothing
+106.50,DRIVE,65,200,61,0.80,0.80,,nothing
+106.60,DRIVE,65,200,61,0.80,0.80,,nothing
+106.70,DRIVE,65,200,61,0.80,0.80,,nothing
+106.80,DRIVE,65,200,61,0.80,0.80,,nothing
+106.90,DRIVE,65,200,61,0.80,0.80,,person:0.83
+107.01,DRIVE,65,200,61,0.80,0.80,,person:0.83
+107.11,DRIVE,65,109,61,0.80,0.80,,nothing
+107.21,DRIVE,65,107,61,0.80,0.80,,nothing
+108.51,LOOK,103,163,163,0.65,0.65,more space on the right,nothing
+108.51,CURVE,103,163,163,0.85,0.45,right,nothing
+108.81,CURVE,103,135,163,0.85,0.45,right,nothing
+108.91,DRIVE,103,161,163,0.80,0.80,,nothing
+109.01,DRIVE,103,161,163,0.80,0.80,,nothing
+109.11,DRIVE,103,153,163,0.80,0.80,,chair:0.96
+109.21,DRIVE,103,154,163,0.80,0.80,,nothing
+109.31,DRIVE,103,128,163,0.80,0.80,,nothing
+109.41,DRIVE,103,126,163,0.80,0.80,,chair:0.96
+109.51,DRIVE,103,125,163,0.80,0.80,,nothing
+109.61,DRIVE,103,122,163,0.80,0.80,,nothing
+109.71,DRIVE,103,121,163,0.80,0.80,,nothing
+109.81,DRIVE,103,119,163,0.80,0.80,,nothing
+109.91,DRIVE,103,118,163,0.80,0.80,,airplane:0.97
+110.01,DRIVE,103,106,163,0.80,0.80,,chair:0.97
+110.11,DRIVE,103,106,163,0.80,0.80,,nothing
+110.21,DRIVE,103,105,163,0.80,0.80,,nothing
+110.31,DRIVE,103,102,163,0.80,0.80,,nothing
+111.61,LOOK,91,77,84,0.65,0.65,more space on the right,nothing
+111.61,CURVE,91,77,84,0.85,0.35,right,nothing
+111.71,CURVE,91,76,84,0.85,0.34,right,nothing
+111.81,CURVE,91,74,84,0.85,0.33,right,nothing
+111.91,CURVE,91,72,84,0.85,0.33,right,nothing
+112.01,CURVE,91,70,84,0.85,0.32,right,nothing
+112.11,CURVE,91,69,84,0.85,0.31,right,nothing
+112.21,CURVE,91,67,84,0.85,0.30,right,nothing
+112.31,CURVE,91,67,84,0.85,0.30,right,car:1.00
+112.41,CURVE,91,66,84,0.85,0.30,right,nothing
+112.51,CURVE,91,87,84,0.85,0.39,right,nothing
+112.61,CURVE,91,92,84,0.85,0.42,right,nothing
+112.72,CURVE,91,57,84,0.85,0.26,right,nothing
+113.02,DRIVE,91,139,84,0.80,0.80,,nothing
+113.12,DRIVE,91,138,84,0.80,0.80,,nothing
+113.22,DRIVE,91,143,84,0.80,0.80,,nothing
+113.32,DRIVE,91,141,84,0.80,0.80,,backpack:0.94
+113.42,DRIVE,91,137,84,0.80,0.80,,backpack:0.94
+113.52,DRIVE,91,133,84,0.80,0.80,,nothing
+113.62,DRIVE,91,129,84,0.80,0.80,,nothing
+114.92,LOOK,87,75,81,0.65,0.65,more space on the right,nothing
+114.92,CURVE,87,75,81,0.85,0.34,right,nothing
+115.02,CURVE,87,73,81,0.85,0.33,right,nothing
+115.12,CURVE,87,71,81,0.85,0.32,right,nothing
+115.22,CURVE,87,71,81,0.85,0.32,right,nothing
+115.32,CURVE,87,99,81,0.85,0.45,right,nothing
+115.42,CURVE,87,97,81,0.85,0.44,right,nothing
+115.52,CURVE,87,96,81,0.85,0.44,right,nothing
+115.62,CURVE,87,95,81,0.85,0.43,right,nothing
+115.72,CURVE,87,93,81,0.85,0.42,right,nothing
+115.82,CURVE,87,92,81,0.85,0.42,right,person:0.95
+115.92,CURVE,87,91,81,0.85,0.41,right,person:0.95
+116.02,CURVE,87,90,81,0.85,0.41,right,person:0.95
+116.12,DRIVE,87,193,81,0.80,0.80,,nothing
+116.22,DRIVE,87,193,81,0.80,0.80,,nothing
+116.32,DRIVE,87,191,81,0.80,0.80,,nothing
+116.42,DRIVE,87,106,81,0.80,0.80,,nothing
+116.52,DRIVE,87,105,81,0.80,0.80,,nothing
+116.62,DRIVE,87,105,81,0.80,0.80,,nothing
+116.72,DRIVE,87,183,81,0.80,0.80,,nothing
+116.82,DRIVE,87,180,81,0.80,0.80,,nothing
+116.92,DRIVE,87,177,81,0.80,0.80,,nothing
+118.43,LOOK,85,154,160,0.65,0.65,more space on the right,nothing
+118.43,CURVE,85,154,160,0.85,0.45,right,nothing
+118.53,CURVE,85,153,160,0.85,0.45,right,book:0.87
+118.63,CURVE,85,150,160,0.85,0.45,right,book:0.87
+118.73,CURVE,85,148,160,0.85,0.45,right,nothing
+118.83,DRIVE,85,147,160,0.80,0.80,,nothing
+118.93,DRIVE,85,145,160,0.80,0.80,,nothing
+119.03,DRIVE,85,144,160,0.80,0.80,,book:0.85
+119.13,DRIVE,85,142,160,0.80,0.80,,nothing
+119.23,DRIVE,85,140,160,0.80,0.80,,nothing
+119.33,DRIVE,85,138,160,0.80,0.80,,nothing
+119.43,DRIVE,85,137,160,0.80,0.80,,nothing
+119.53,DRIVE,85,135,160,0.80,0.80,,nothing
+119.63,DRIVE,85,132,160,0.80,0.80,,nothing
+119.73,DRIVE,85,131,160,0.80,0.80,,nothing
+119.83,DRIVE,85,128,160,0.80,0.80,,nothing
+119.93,DRIVE,85,127,160,0.80,0.80,,nothing
+120.03,DRIVE,85,124,160,0.80,0.80,,nothing
+120.13,DRIVE,85,123,160,0.80,0.80,,nothing
+120.23,DRIVE,85,122,160,0.80,0.80,,nothing
+120.33,DRIVE,85,119,160,0.80,0.80,,nothing
+120.43,DRIVE,85,118,160,0.80,0.80,,nothing
+120.53,DRIVE,85,116,160,0.80,0.80,,book:0.90
+120.63,DRIVE,85,114,160,0.80,0.80,,nothing
+120.73,DRIVE,85,112,160,0.80,0.80,,nothing
+120.84,DRIVE,85,111,160,0.80,0.80,,nothing
+120.94,DRIVE,85,109,160,0.80,0.80,,nothing
+121.04,DRIVE,85,107,160,0.80,0.80,,book:0.90
+121.14,DRIVE,85,106,160,0.80,0.80,,nothing
+121.44,DRIVE,85,101,160,0.80,0.80,,nothing
+121.54,DRIVE,85,100,160,0.80,0.80,,book:0.90
+121.64,DRIVE,85,100,160,0.80,0.80,,book:0.92
+121.74,DRIVE,85,168,160,0.80,0.80,,book:0.91
+121.84,DRIVE,85,159,160,0.80,0.80,,book:0.91
+123.14,LOOK,85,87,81,0.65,0.65,more space on the right,nothing
+123.14,CURVE,85,87,81,0.85,0.39,right,nothing
